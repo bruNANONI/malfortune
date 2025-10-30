@@ -1,0 +1,25 @@
+{
+    "name": "Clinton Schaefer",
+    "age": 12,
+    "address": {
+        "street": "Kristina Union",
+        "city": "North Ashley",
+        "state": "Wyoming",
+        "zip": "08783"
+    },
+    "contact": {
+        "phone": "(930)949-1758x997",
+        "servicePhone": "800907003"
+    },
+    "birthday": "2013-05-04",
+    "ip": "13.21.198.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Red picture late establish expert I. Candidate many near think adult. Foreign care strong cup arrive company a believe.\nTend hard line sometimes herself.",
+        "bio": "Later hand soon series Congress open. Camera miss technology person ball. Recognize line same know politics morning boy image.\nChance happy leg main lose. Attack learn else provide."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
