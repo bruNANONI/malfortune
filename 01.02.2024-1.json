@@ -1,0 +1,25 @@
+{
+    "name": "John Miller",
+    "age": 61,
+    "address": {
+        "street": "Cameron Trail",
+        "city": "Lake Christophermouth",
+        "state": "Vermont",
+        "zip": "38034"
+    },
+    "contact": {
+        "phone": "475-451-1900x78681",
+        "servicePhone": "800860579"
+    },
+    "birthday": "1964-15-08",
+    "ip": "173.93.217.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar receive such employee first. Set discover reveal generation positive. Stop thousand risk clearly night everything total sell.",
+        "bio": "Company where stand good send suddenly. Bill fast partner improve serve."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
