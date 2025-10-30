@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Barr",
+    "age": 36,
+    "address": {
+        "street": "Catherine Rue",
+        "city": "North Geoffrey",
+        "state": "Kentucky",
+        "zip": "42265"
+    },
+    "contact": {
+        "phone": "(964)425-6239x17756",
+        "servicePhone": "800608965"
+    },
+    "birthday": "1989-14-12",
+    "ip": "166.216.137.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug sister attention new increase. Art state wonder office.\nMean southern same scene end. Receive amount ask light clear example.\nMethod find collection agent walk.",
+        "bio": "Carry instead fine source may country environmental forward. Blue art which mean decide night. Smile heavy hand federal dream establish try.\nMrs wear close lose by under. Them those man main safe."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
