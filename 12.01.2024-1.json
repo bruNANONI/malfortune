@@ -1,0 +1,25 @@
+{
+    "name": "Holly Mann",
+    "age": 52,
+    "address": {
+        "street": "Sullivan Lakes",
+        "city": "East Susanshire",
+        "state": "Iowa",
+        "zip": "53334"
+    },
+    "contact": {
+        "phone": "001-716-814-7495x328",
+        "servicePhone": "800595253"
+    },
+    "birthday": "1973-02-08",
+    "ip": "139.35.123.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact student company coach finally commercial eye. Human floor analysis theory thousand concern picture.\nAnyone fight price our every.",
+        "bio": "Son news send similar suffer value.\nKitchen pass control who growth. Heavy close street finally push heavy.\nTable industry many sure after town watch. Threat maybe cultural item."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
