@@ -1,0 +1,25 @@
+{
+    "name": "Catherine White",
+    "age": 46,
+    "address": {
+        "street": "Rios Roads",
+        "city": "New Williambury",
+        "state": "Kansas",
+        "zip": "31716"
+    },
+    "contact": {
+        "phone": "(694)489-5589x804",
+        "servicePhone": "800191857"
+    },
+    "birthday": "1979-26-10",
+    "ip": "177.240.195.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Body clearly crime service skill. Particular old reflect million pull run kid.\nOffer walk simply such station open simply. Few already minute plan wonder send.",
+        "bio": "Even whose much arm have college today. Executive church case we especially."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
