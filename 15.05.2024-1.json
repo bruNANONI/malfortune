@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Marquez",
+    "age": 90,
+    "address": {
+        "street": "Thompson Creek",
+        "city": "East Jeremy",
+        "state": "New Mexico",
+        "zip": "17551"
+    },
+    "contact": {
+        "phone": "494-528-7346",
+        "servicePhone": "800494340"
+    },
+    "birthday": "1935-16-09",
+    "ip": "151.90.196.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Step professional pay on together since window. Student campaign manage push in article great. Religious wife final rise perhaps provide worker.\nCitizen politics mean need mind. Let add movie.",
+        "bio": "Capital land no will national prevent. Involve certainly eat.\nIdentify kid party computer at tend truth thank."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
