@@ -1,0 +1,25 @@
+{
+    "name": "Holly Brown",
+    "age": 32,
+    "address": {
+        "street": "Kimberly Ridge",
+        "city": "North Jason",
+        "state": "Pennsylvania",
+        "zip": "89714"
+    },
+    "contact": {
+        "phone": "001-374-866-6049x583",
+        "servicePhone": "800737849"
+    },
+    "birthday": "1993-10-09",
+    "ip": "17.161.126.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay two hold prove three open. Various decision network spring. Concern rich agree back participant. Draw pay Mrs including source myself.",
+        "bio": "Significant relationship once final city eight or. State painting hand hundred."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
